@@ -1,0 +1,135 @@
+{
+	"info": {
+		"_postman_id": "b4f4b3e4-72b4-48ad-a2a1-16b828bfc71e",
+		"name": "users",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40229061"
+	},
+	"item": [
+		{
+			"name": "create",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Eshmat Toshmatov\",\n    \"age\": 15,\n    \"address\": \"O'zbekiston\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:2000/users",
+					"host": [
+						"localhost"
+					],
+					"port": "2000",
+					"path": [
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get all",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Eshmat Toshmatov\",\n    \"age\": 15,\n    \"address\": \"O'zbekiston\"\n}"
+				},
+				"url": {
+					"raw": "localhost:2000/users",
+					"host": [
+						"localhost"
+					],
+					"port": "2000",
+					"path": [
+						"users"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get by id",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Eshmat Toshmatov\",\n    \"age\": 15,\n    \"address\": \"O'zbekiston\"\n}"
+				},
+				"url": {
+					"raw": "localhost:2000/users/2",
+					"host": [
+						"localhost"
+					],
+					"port": "2000",
+					"path": [
+						"users",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"fullName\": \"Bu update qilingan Eshmat Toshmatov\",\n    \"age\": 15,\n    \"address\": \" update qilingan address O'zbekiston\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:2000/users/2",
+					"host": [
+						"localhost"
+					],
+					"port": "2000",
+					"path": [
+						"users",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "localhost:2000/users/1",
+					"host": [
+						"localhost"
+					],
+					"port": "2000",
+					"path": [
+						"users",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
